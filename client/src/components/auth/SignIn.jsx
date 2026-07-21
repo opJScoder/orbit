@@ -192,19 +192,22 @@ function handleGoogleError() {
     busy ? "pointer-events-none opacity-70" : ""
   }`}
 >
-<div className="w-full flex justify-center">
-    <div className="w-full max-w-[350px]">
-        <GoogleLogin
-  onSuccess={handleGoogleSuccess}
-  onError={handleGoogleError}
-  theme="filled_black"
-  shape="pill"
-  size="large"
-  text="continue_with"
-  width="350"
-/>
+  <div className="w-full flex justify-center">
+    <div 
+      className="w-full max-w-[350px] overflow-hidden rounded-full" 
+      style={{ colorScheme: "light" }}
+    >
+      <GoogleLogin
+        onSuccess={handleGoogleSuccess}
+        onError={handleGoogleError}
+        theme="filled_black"
+        shape="pill"
+        size="large"
+        text="continue_with"
+        width="350px"
+      />
     </div>
-</div>
+  </div>
 </div>
 
           <div className="my-6 flex items-center gap-3 text-xs uppercase tracking-widest text-faint">
