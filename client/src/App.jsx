@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import Landing from "./components/pages/Landing";
 import SignIn from './components/auth/SignIn.jsx'
 import Onboarding from './components/onboarding/Onboarding.jsx'
 import Dashboard from './components/dashboard/Dashboard.jsx'
@@ -100,9 +99,9 @@ setStage("dashboard")
   async function handleOnboarded(profile) {
   try {
     const res = await fetch(`${import.meta.env.VITE_API_URL}/students`, {
-      method: "POST`,
+      method: "POST",
       headers: {
-  "Content-Type": "application/json`,
+  "Content-Type": "application/json",
   Authorization: `Bearer ${localStorage.getItem("token")}`,
 },
       body: JSON.stringify({
