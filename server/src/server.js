@@ -16,6 +16,7 @@ app.use(
       "http://localhost:5173",
       process.env.CLIENT_URL,
     ],
+    methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
     credentials: true,
   })
 );

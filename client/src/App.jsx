@@ -60,7 +60,7 @@ setStage("dashboard")
 }, [])
   
   async function handleAuthenticated(data) {
-  localStorage.setItem("token`, data.token)
+  localStorage.setItem("token", data.token)
 
   setStage("loading")
 
@@ -125,7 +125,7 @@ if (!data.success) {
 }
 
 if (data.token) {
-  localStorage.setItem("token`, data.token);
+  localStorage.setItem("token", data.token);
 }
 
 setStudent(data.student);
