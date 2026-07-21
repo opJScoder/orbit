@@ -192,20 +192,30 @@ function handleGoogleError() {
     busy ? "pointer-events-none opacity-70" : ""
   }`}
 >
-<div className="w-full flex justify-center">
-    <div className="w-full max-w-[350px]">
-        <GoogleLogin
-  onSuccess={handleGoogleSuccess}
-  onError={handleGoogleError}
-  theme="filled_black"
-  shape="pill"
-  size="large"
-  text="continue_with"
-  width="350"
-/>
+<div className={`mt-6 flex justify-center ${
+    busy ? "pointer-events-none opacity-70" : ""
+  }`}
+>
+  <div className="w-full flex justify-center">
+    {/* 1. Add style={{ colorScheme: "light" }} to the direct parent container */}
+    {/* 2. Added rounded-full and overflow-hidden to clip any stray iframe rendering edges */}
+    <div 
+      className="w-full max-w-[350px] overflow-hidden rounded-full" 
+      style={{ colorScheme: "light" }}
+    >
+      <GoogleLogin
+        onSuccess={handleGoogleSuccess}
+        onError={handleGoogleError}
+        theme="filled_black"
+        shape="pill"
+        size="large"
+        text="continue_with"
+        width="350px"  {/* Always add "px" explicitly for fixed string layouts */}
+      />
     </div>
+  </div>
 </div>
-</div>
+
 
           <div className="my-6 flex items-center gap-3 text-xs uppercase tracking-widest text-faint">
             <span className="h-px flex-1 bg-line" />
