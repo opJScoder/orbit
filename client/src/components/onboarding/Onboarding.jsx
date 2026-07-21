@@ -30,10 +30,10 @@ const [error, setError] = useState("")
 
 const [form, setForm] = useState(
   saved.form ?? {
-    name: "",
-    enrollment: "",
-    spi: "",
-    cpi: "",
+    name: "`,
+    enrollment: "`,
+    spi: "`,
+    cpi: "`,
   }
 )
   const step = STEPS[stepIndex]
@@ -47,7 +47,7 @@ const [form, setForm] = useState(
   }, [form.enrollment])
 useEffect(() => {
   localStorage.setItem(
-    "onboarding",
+    "onboarding`,
     JSON.stringify({
       stepIndex,
       form,

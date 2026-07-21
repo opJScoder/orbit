@@ -21,7 +21,7 @@ if (!token) {
 }
 
     try {
-      const res = await fetch("http://localhost:5000/auth/me", {
+      const res = await fetch(`${import.meta.env.VITE_API_URL}/auth/me`, {
         headers: {
           Authorization: `Bearer ${token}`,
         },
@@ -60,12 +60,12 @@ setStage("dashboard")
 }, [])
   
   async function handleAuthenticated(data) {
-  localStorage.setItem("token", data.token)
+  localStorage.setItem("token`, data.token)
 
   setStage("loading")
 
   try {
-    const res = await fetch("http://localhost:5000/auth/me", {
+    const res = await fetch(`${import.meta.env.VITE_API_URL}/auth/me`, {
       headers: {
         Authorization: `Bearer ${data.token}`,
       },
@@ -99,10 +99,10 @@ setStage("dashboard")
 }
   async function handleOnboarded(profile) {
   try {
-    const res = await fetch("http://localhost:5000/students", {
-      method: "POST",
+    const res = await fetch(`${import.meta.env.VITE_API_URL}/students`, {
+      method: "POST`,
       headers: {
-  "Content-Type": "application/json",
+  "Content-Type": "application/json`,
   Authorization: `Bearer ${localStorage.getItem("token")}`,
 },
       body: JSON.stringify({
@@ -125,7 +125,7 @@ if (!data.success) {
 }
 
 if (data.token) {
-  localStorage.setItem("token", data.token);
+  localStorage.setItem("token`, data.token);
 }
 
 setStudent(data.student);

@@ -38,10 +38,10 @@ export default function SignIn({ onAuthenticated }) {
   setMode("email-loading")
 
   try {
-    const res = await fetch("http://localhost:5000/auth/email", {
-      method: "POST",
+    const res = await fetch(`${import.meta.env.VITE_API_URL}/auth/email`, {
+      method: "POST`,
       headers: {
-        "Content-Type": "application/json",
+        "Content-Type": "application/json`,
       },
       body: JSON.stringify({
         email,
@@ -67,7 +67,7 @@ export default function SignIn({ onAuthenticated }) {
 }
 
 function handleEnterOrbit() {
-  localStorage.setItem("orbit-welcome", "true")
+  localStorage.setItem("orbit-welcome`, "true")
   setShowOverlay(false)
 }
 
@@ -75,10 +75,10 @@ async function handleGoogleSuccess(response) {
   setMode("google-loading")
 
   try {
-    const res = await fetch("http://localhost:5000/auth/google", {
-      method: "POST",
+    const res = await fetch(`${import.meta.env.VITE_API_URL}/auth/google`, {
+      method: "POST`,
       headers: {
-        "Content-Type": "application/json",
+        "Content-Type": "application/json`,
       },
       body: JSON.stringify({
         credential: response.credential,
