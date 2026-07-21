@@ -54,6 +54,13 @@ body {
   overflow-x: hidden;
 }
 
+/* Target the Google Sign-In button container */
+iframe[src^="https://google.com"] {
+  background-color: transparent !important;
+  color-scheme: dark;
+}
+
+
 h1, h2, h3, h4 {
   font-family: var(--font-display);
   letter-spacing: -0.01em;
