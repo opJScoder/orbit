@@ -210,7 +210,7 @@ function handleGoogleError() {
         shape="pill"
         size="large"
         text="continue_with"
-        width="350px"  {/* Always add "px" explicitly for fixed string layouts */}
+        width="350px"  
       />
     </div>
   </div>
